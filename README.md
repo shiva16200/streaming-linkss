@@ -1,7 +1,7 @@
 # STREAMING LINK
 
 LINK:
-http://202.166.192.207/ffplay/wc-Himalaya3/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTc5NjAxODMxNSZ2YWxpZF9taW51dGVzPTE0NDAmaWQ9MjAwJmhhc2hfdmFsdWU9M2VjNTVmNTU2NzE0NmY0MzdiNDI2OTk5YzZhNWQ5Zjc=
+http://202.166.192.207/ffplay/wc-Himalaya3/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTc5NjA4NjU0MSZ2YWxpZF9taW51dGVzPTE0NDAmaWQ9MjAwJmhhc2hfdmFsdWU9MGE1NDMxMDczMGYzNjU1N2NhZTJmMmE3N2Q3MzkxMGM=
 
-Generated: 2026-11-30 05:58:35
+Generated: 2026-12-01 00:55:41
 Expires: 24 hours
